@@ -1,0 +1,13 @@
+C:\Users\50372\Desktop\Graficador en 2D\Graficador2D\Graficador2D\bin\Debug\Graficador2D.exe.config
+C:\Users\50372\Desktop\Graficador en 2D\Graficador2D\Graficador2D\bin\Debug\Graficador2D.exe
+C:\Users\50372\Desktop\Graficador en 2D\Graficador2D\Graficador2D\bin\Debug\Graficador2D.pdb
+C:\Users\50372\Desktop\Graficador en 2D\Graficador2D\Graficador2D\bin\Debug\NCalc.dll
+C:\Users\50372\Desktop\Graficador en 2D\Graficador2D\Graficador2D\obj\Debug\Graficador2D.csproj.AssemblyReference.cache
+C:\Users\50372\Desktop\Graficador en 2D\Graficador2D\Graficador2D\obj\Debug\Graficador2D.Form1.resources
+C:\Users\50372\Desktop\Graficador en 2D\Graficador2D\Graficador2D\obj\Debug\Graficador2D.Properties.Resources.resources
+C:\Users\50372\Desktop\Graficador en 2D\Graficador2D\Graficador2D\obj\Debug\Graficador2D.csproj.GenerateResource.cache
+C:\Users\50372\Desktop\Graficador en 2D\Graficador2D\Graficador2D\obj\Debug\Graficador2D.csproj.CoreCompileInputs.cache
+C:\Users\50372\Desktop\Graficador en 2D\Graficador2D\Graficador2D\obj\Debug\Graficad.90883515.Up2Date
+C:\Users\50372\Desktop\Graficador en 2D\Graficador2D\Graficador2D\obj\Debug\Graficador2D.exe
+C:\Users\50372\Desktop\Graficador en 2D\Graficador2D\Graficador2D\obj\Debug\Graficador2D.pdb
+C:\Users\50372\Desktop\Graficador en 2D\Graficador2D\Graficador2D\obj\Debug\Graficador2D.Integrantes_e_Instrucciones.resources
